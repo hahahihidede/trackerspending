@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Daily Spending Tracker",
+  "description": "An elegant and simple application to record daily spending in IDR and MYR, with data formatted for easy integration with a Google Spreadsheet.",
+  "requestFramePermissions": []
+}
